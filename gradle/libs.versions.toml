@@ -1,0 +1,29 @@
+[versions]
+agp = "9.1.0"
+kotlin = "2.3.10"
+vanniktech = "0.30.0"
+appcompat = "1.7.1"
+core-ktx = "1.16.0"
+recyclerview = "1.4.0"
+material = "1.13.0"
+threetenabp = "1.4.8"
+timber = "5.0.1"
+junit = "4.13.2"
+parceler-api = "1.1.13"
+
+[libraries]
+appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
+core-ktx = { module = "androidx.core:core-ktx", version.ref = "core-ktx" }
+recyclerview = { module = "androidx.recyclerview:recyclerview", version.ref = "recyclerview" }
+material = { module = "com.google.android.material:material", version.ref = "material" }
+threetenabp = { module = "com.jakewharton.threetenabp:threetenabp", version.ref = "threetenabp" }
+timber = { module = "com.jakewharton.timber:timber", version.ref = "timber" }
+junit = { module = "junit:junit", version.ref = "junit" }
+parceler-api = { module = "org.parceler:parceler-api", version.ref = "parceler-api" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+vanniktech-maven-publish = { id = "com.vanniktech.maven.publish", version.ref = "vanniktech" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-kapt = { id = "org.jetbrains.kotlin.kapt", version.ref = "kotlin" }

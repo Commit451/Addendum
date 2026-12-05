@@ -1,5 +1,5 @@
 plugins {
-    id("com.android.application")
+    alias(libs.plugins.android.application)
 }
 
 android {
@@ -31,9 +31,9 @@ android {
 }
 
 dependencies {
-    implementation("androidx.core:core-ktx:1.16.0")
-    implementation("androidx.appcompat:appcompat:1.7.1")
-    implementation("com.jakewharton.timber:timber:5.0.1")
+    implementation(libs.core.ktx)
+    implementation(libs.appcompat)
+    implementation(libs.timber)
 
     implementation(project(":addendum"))
     implementation(project(":addendum-design"))
