@@ -1,12 +1,18 @@
 [versions]
-agp = "9.1.0"
-kotlin = "2.3.10"
-vanniktech = "0.30.0"
-appcompat = "1.7.1"
-core-ktx = "1.16.0"
+agp = "9.5.3"
+kotlin = "2.5.0"
+dokka = "2.3.0"
+vanniktech = "0.37.0"
+compileSdk = "37"
+compileSdkMinor = "2"
+targetSdk = "37"
+minSdk = "23"
+java = "17"
+appcompat = "1.8.0"
+core-ktx = "1.19.1"
 recyclerview = "1.4.0"
-material = "1.13.0"
-threetenabp = "1.4.8"
+material = "1.14.0"
+threetenabp = "1.4.9"
 timber = "5.0.1"
 junit = "4.13.2"
 parceler-api = "1.1.13"
@@ -25,5 +31,5 @@ parceler-api = { module = "org.parceler:parceler-api", version.ref = "parceler-a
 android-application = { id = "com.android.application", version.ref = "agp" }
 android-library = { id = "com.android.library", version.ref = "agp" }
 vanniktech-maven-publish = { id = "com.vanniktech.maven.publish", version.ref = "vanniktech" }
-kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
-kotlin-kapt = { id = "org.jetbrains.kotlin.kapt", version.ref = "kotlin" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+dokka = { id = "org.jetbrains.dokka", version.ref = "dokka" }
